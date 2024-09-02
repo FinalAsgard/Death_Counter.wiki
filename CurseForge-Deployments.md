@@ -1,0 +1,1 @@
+The deployments to curseforge are actually automatic. Just tag a new release.
