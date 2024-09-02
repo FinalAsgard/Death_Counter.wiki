@@ -1,4 +1,4 @@
 Welcome to the Death_Counter wiki!
 
-[[Manual Tests]]
-[[Curseforge Deployments]]
+* [[Manual Tests]]
+* [[Curseforge Deployments]]
